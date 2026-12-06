@@ -1,0 +1,39 @@
+{
+ "id": "r1796574180106",
+ "ok": true,
+ "jobs": [
+  {
+   "type": "shoot",
+   "out": "s1",
+   "result": {
+    "desktop": true,
+    "mobile": true
+   },
+   "sec": 46.8
+  },
+  {
+   "type": "shoot",
+   "out": "s2",
+   "result": {
+    "desktop": true,
+    "mobile": true
+   },
+   "sec": 52.1
+  },
+  {
+   "type": "shoot",
+   "out": "s3",
+   "result": {
+    "desktop": true,
+    "mobile": true
+   },
+   "sec": 25.8
+  },
+  {
+   "type": "video",
+   "out": "reel.mp4",
+   "result": null,
+   "sec": 62.8
+  }
+ ]
+}
